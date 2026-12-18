@@ -1,0 +1,165 @@
+{
+  "username": "ITSKANISHKA",
+  "name": "KANISHKA",
+  "role": "CS student building AI agents and full-stack apps",
+  "location": "GLA University, India",
+  "avatar": {
+    "file": "avatar.jpg",
+    "zoom": 1,
+    "focusX": 0.5,
+    "focusY": 0.42,
+    "bgTolerance": 42
+  },
+  "about": [
+    {
+      "message": "feat: building STRATEGOS, a data analyst agent",
+      "date": "today"
+    },
+    {
+      "message": "learn: agentic AI, RAG and self-healing CI/CD",
+      "date": "this week"
+    },
+    {
+      "message": "ship: Nova, a full-stack e-commerce platform",
+      "date": "Sep 2026"
+    },
+    {
+      "message": "init: started Computer Science at GLA University",
+      "date": "2023"
+    }
+  ],
+  "stack": [
+    {
+      "name": "Python",
+      "slug": "python"
+    },
+    {
+      "name": "Java",
+      "slug": "openjdk"
+    },
+    {
+      "name": "JavaScript",
+      "slug": "javascript"
+    },
+    {
+      "name": "React",
+      "slug": "react"
+    },
+    {
+      "name": "Next.js",
+      "slug": "nextdotjs"
+    },
+    {
+      "name": "Node.js",
+      "slug": "nodedotjs"
+    },
+    {
+      "name": "Express",
+      "slug": "express"
+    },
+    {
+      "name": "FastAPI",
+      "slug": "fastapi"
+    },
+    {
+      "name": "Django",
+      "slug": "django"
+    },
+    {
+      "name": "MongoDB",
+      "slug": "mongodb"
+    },
+    {
+      "name": "PostgreSQL",
+      "slug": "postgresql"
+    },
+    {
+      "name": "Docker",
+      "slug": "docker"
+    },
+    {
+      "name": "Git",
+      "slug": "git"
+    },
+    {
+      "name": "GitHub",
+      "slug": "github"
+    },
+    {
+      "name": "Vercel",
+      "slug": "vercel"
+    },
+    {
+      "name": "Supabase",
+      "slug": "supabase"
+    }
+  ],
+  "projects": [
+    {
+      "name": "HealPipe / ASEA",
+      "url": "https://github.com/ITSKANISHKA/ASEA",
+      "description": "Autonomous CI/CD healing agent. Reads a failing build, asks an LLM for a patch, re-runs tests.",
+      "language": "Python",
+      "tags": [
+        "CI/CD",
+        "LLM agents",
+        "GPT-4.1"
+      ]
+    },
+    {
+      "name": "Nova",
+      "url": "https://github.com/ITSKANISHKA/Nova",
+      "description": "Full-stack e-commerce platform built solo and deployed on Vercel, Render and MongoDB Atlas.",
+      "language": "JavaScript",
+      "tags": [
+        "React",
+        "Node.js",
+        "MongoDB"
+      ]
+    },
+    {
+      "name": "Ostrich",
+      "url": "https://github.com/ITSKANISHKA/Ostirch",
+      "description": "AI-native knowledge workspace with hybrid RAG and Hindi-first voice. I co-built the backend.",
+      "language": "Python",
+      "tags": [
+        "FastAPI",
+        "RAG",
+        "Qdrant"
+      ]
+    },
+    {
+      "name": "TrustLens",
+      "url": "https://github.com/ITSKANISHKA/TrustLens",
+      "description": "Payment fraud analytics dashboard with AI insights, fraud alerts and a floating chatbot.",
+      "language": "JavaScript",
+      "tags": [
+        "React",
+        "Vite",
+        "Gemini"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "slug": "github",
+      "url": "https://github.com/ITSKANISHKA"
+    },
+    {
+      "label": "LinkedIn",
+      "slug": "linkedin",
+      "url": ""
+    },
+    {
+      "label": "Instagram",
+      "slug": "instagram",
+      "url": ""
+    },
+    {
+      "label": "Email",
+      "slug": "gmail",
+      "url": ""
+    }
+  ]
+}
