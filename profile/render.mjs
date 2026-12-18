@@ -18,8 +18,8 @@ const FONT = {
 };
 
 const THEMES = {
-  light: { card: '#FBF3EC', border: '#EAD3CC', text: '#1E0B0C', sub: '#7A5E5A', sq: ['#F1E2DD', '#F7C6BF', '#F08A80', '#E1141A', '#9A0B10'], lang: ['#9A0B10', '#E1141A', '#F08A80', '#F7C6BF', '#CDB5AF'] },
-  dark: { card: '#140A0B', border: '#2E1A1C', text: '#FBF3EC', sub: '#A98F8B', sq: ['#24100F', '#5A0D12', '#9A1218', '#E1141A', '#FF5A5E'], lang: ['#FF5A5E', '#E1141A', '#9A1218', '#5A0D12', '#6B5250'] },
+  light: { card: '#F3F7FC', border: '#CFDDEE', text: '#0B1A2E', sub: '#566F8F', sq: ['#E3ECF7', '#B7D3F5', '#6FA8EE', '#1F6FEB', '#0B3D91'], lang: ['#0B3D91', '#1F6FEB', '#6FA8EE', '#B7D3F5', '#B5C4D6'] },
+  dark: { card: '#0A1018', border: '#1A2A3F', text: '#EAF2FC', sub: '#8FA7C4', sq: ['#101C2E', '#0F3366', '#1558B8', '#1F6FEB', '#58A6FF'], lang: ['#58A6FF', '#1F6FEB', '#1558B8', '#0F3366', '#4A5E78'] },
 };
 
 // ---------- helpers ----------
